@@ -1,0 +1,16 @@
+{
+  "name": "pa",
+  "owner": {
+    "name": "Ori Donner"
+  },
+  "metadata": {
+    "description": "Ori personal assistant"
+  },
+  "plugins": [
+    {
+      "name": "pa",
+      "source": ".",
+      "description": "Skills, rules, and environment hook for Ori's personal assistant"
+    }
+  ]
+}

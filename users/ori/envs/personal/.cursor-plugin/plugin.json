@@ -1,0 +1,25 @@
+{
+  "name": "pa-ori-personal",
+  "displayName": "ori-personal",
+  "version": "0.1.0",
+  "description": "Ori personal environment",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "GOOGLE_OAUTH_CLIENT_ID": {
+        "type": "string",
+        "title": "Google OAuth Client ID",
+        "description": "Web application OAuth client for the People MCP server"
+      },
+      "GOOGLE_OAUTH_CLIENT_SECRET": {
+        "type": "string",
+        "title": "Google OAuth Client Secret",
+        "description": "Web application OAuth client secret for the People MCP server"
+      }
+    },
+    "required": [
+      "GOOGLE_OAUTH_CLIENT_ID",
+      "GOOGLE_OAUTH_CLIENT_SECRET"
+    ]
+  }
+}

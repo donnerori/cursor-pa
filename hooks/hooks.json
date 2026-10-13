@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "workspaceOpen": [
+      {
+        "command": "/Users/ori/Documents/pa/scripts/load-env-mcp.py"
+      }
+    ]
+  }
+}

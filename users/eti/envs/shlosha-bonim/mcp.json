@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "priority": {
+      "command": "/Users/ori/Documents/mcp-servers/priority/run.sh",
+      "args": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+---
+name: eti-shlosha-bonim
+description: Eti Shlosha Bonim environment
+status: active
+alwaysApply: false
+---
+
+User: eti
+Environment: shlosha-bonim
+Account: not named yet

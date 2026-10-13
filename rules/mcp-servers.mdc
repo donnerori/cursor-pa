@@ -1,0 +1,36 @@
+---
+description: Marketplace MCP plugins in Customize; local servers only when no plugin exists
+alwaysApply: true
+---
+
+# MCP servers
+
+Install an MCP server from **Customize** when the Cursor marketplace has a plugin. Do not add that server to `users/<user>/envs/<env>/mcp.json`.
+
+A local `command` (`run.sh`) or a remote `url` belongs in the environment file only when the marketplace has no plugin for that server.
+
+## Marketplace plugins
+
+| Plugin | Server |
+|--------|--------|
+| gmail | Gmail |
+| google-drive | Drive |
+| google-docs | Docs |
+| google-sheets | Sheets |
+| google-calendar | Calendar |
+| zoom | Zoom |
+| 1password | 1Password |
+
+Origin is a user MCP. It is not an environment entry.
+
+## Local only
+
+| Server | Environment | Start |
+|--------|-------------|--------|
+| people | ori personal | `https://people.googleapis.com/mcp/v1`. Client id and secret are `${GOOGLE_OAUTH_CLIENT_ID}` and `${GOOGLE_OAUTH_CLIENT_SECRET}` on the ori-personal plugin (Customize → ori-personal → Configure). Never write the secret into `mcp.json`. |
+| sumit | ori personal | `mcp-servers/sumit/run.sh` |
+| whatsapp | ori personal | `mcp-servers/whatsapp/run.sh` |
+| outlook-graph | ori tandemg | `mcp-servers/outlook/run.sh` |
+| priority | eti shlosha-bonim | `mcp-servers/priority/run.sh` |
+
+`gmail/run.sh` is unused. Gmail is the marketplace plugin.

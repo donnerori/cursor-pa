@@ -1,0 +1,43 @@
+{
+  "name": "pa",
+  "displayName": "pa",
+  "version": "0.4.0",
+  "description": "Ori's personal assistant \u2014 skills/rules SSOT. Data in MY_PA_HOME. VAT income/expenses/donations + include-review canvas.",
+  "author": {
+    "name": "Ori Donner"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pa",
+    "vat",
+    "sumit",
+    "gmail",
+    "people",
+    "rb-lock",
+    "freelance"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "MY_PA_HOME": {
+        "type": "string",
+        "title": "PA plugin directory",
+        "description": "Absolute path to the pa plugin (skills, rules, agents).",
+        "default": "/Users/ori/Documents/pa"
+      },
+      "GOOGLE_OAUTH_CLIENT_ID": {
+        "type": "string",
+        "title": "Google OAuth Client ID",
+        "description": "Web application OAuth client for Workspace MCP"
+      },
+      "GOOGLE_OAUTH_CLIENT_SECRET": {
+        "type": "string",
+        "title": "Google OAuth Client Secret",
+        "description": "Web application OAuth client secret for Workspace MCP"
+      }
+    },
+    "required": [
+      "MY_PA_HOME"
+    ]
+  }
+}

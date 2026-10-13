@@ -1,0 +1,10 @@
+---
+name: ori-tikal
+description: Ori Tikal environment
+status: active
+alwaysApply: false
+---
+
+User: ori
+Environment: tikal
+Account: ori.donner@tikalk.com (Google)

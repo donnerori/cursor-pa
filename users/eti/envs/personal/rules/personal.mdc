@@ -1,0 +1,10 @@
+---
+name: eti-personal
+description: Eti personal environment
+status: active
+alwaysApply: false
+---
+
+User: eti
+Environment: personal
+Account: not named yet

@@ -1,0 +1,12 @@
+---
+name: ori-aidoc-whatsapp
+description: WhatsApp groups for Ori's Aidoc environment
+alwaysApply: false
+---
+
+User: ori
+Server: whatsapp
+Environment: aidoc
+Account: ori.donner@gmail.com
+Groups:
+- none named yet

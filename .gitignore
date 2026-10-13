@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Secrets stay in the data workspace, not this plugin
+.env
+.env.*
+credentials.json
+client_secret*.json
+*.pem

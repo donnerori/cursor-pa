@@ -1,0 +1,12 @@
+---
+name: ori-tikal-whatsapp
+description: WhatsApp groups for Ori's Tikal environment
+alwaysApply: false
+---
+
+User: ori
+Server: whatsapp
+Environment: tikal
+Account: ori.donner@gmail.com
+Groups:
+- none named yet

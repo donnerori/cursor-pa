@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "people": {
+      "url": "https://people.googleapis.com/mcp/v1",
+      "auth": {
+        "CLIENT_ID": "${GOOGLE_OAUTH_CLIENT_ID}",
+        "CLIENT_SECRET": "${GOOGLE_OAUTH_CLIENT_SECRET}",
+        "scopes": [
+          "https://www.googleapis.com/auth/gmail.readonly",
+          "https://www.googleapis.com/auth/gmail.compose",
+          "https://www.googleapis.com/auth/drive.readonly",
+          "https://www.googleapis.com/auth/drive.file",
+          "https://www.googleapis.com/auth/calendar.calendarlist.readonly",
+          "https://www.googleapis.com/auth/calendar.events.readonly",
+          "https://www.googleapis.com/auth/documents.readonly",
+          "https://www.googleapis.com/auth/spreadsheets.readonly",
+          "https://www.googleapis.com/auth/contacts.readonly",
+          "https://www.googleapis.com/auth/userinfo.profile"
+        ]
+      }
+    },
+    "sumit": {
+      "command": "/Users/ori/Documents/mcp-servers/sumit/run.sh",
+      "args": []
+    },
+    "whatsapp": {
+      "command": "/Users/ori/Documents/mcp-servers/whatsapp/run.sh",
+      "args": []
+    }
+  }
+}

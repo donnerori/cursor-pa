@@ -1,0 +1,10 @@
+---
+name: ori-aidoc
+description: Ori Aidoc environment
+status: active
+alwaysApply: false
+---
+
+User: ori
+Environment: aidoc
+Account: ori.donner@aidoc.com (Google)

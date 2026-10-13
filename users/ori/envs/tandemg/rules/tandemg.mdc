@@ -1,0 +1,12 @@
+---
+name: ori-tandemg
+description: Ori TandemG environment
+status: inactive
+alwaysApply: false
+---
+
+User: ori
+Environment: tandemg
+Account: ori.donner@tandemg.com (Microsoft)
+
+Ori no longer works here. Leave this environment in place.

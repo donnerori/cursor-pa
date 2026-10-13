@@ -1,0 +1,10 @@
+---
+name: ori-personal
+description: Ori personal environment
+status: active
+alwaysApply: false
+---
+
+User: ori
+Environment: personal
+Account: ori.donner@gmail.com (Google)

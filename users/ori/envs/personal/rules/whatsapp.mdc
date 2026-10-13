@@ -1,0 +1,12 @@
+---
+name: ori-personal-whatsapp
+description: WhatsApp groups for Ori's personal environment
+alwaysApply: false
+---
+
+User: ori
+Server: whatsapp
+Environment: personal
+Account: ori.donner@gmail.com
+Groups:
+- חשבוניות
