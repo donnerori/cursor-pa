@@ -1,6 +1,6 @@
-# pa (Cursor plugin)
+# cursor-pa (Cursor plugin)
 
-Local plugin: `~/.cursor/plugins/local/pa` → `/Users/ori/Documents/pa`
+Local plugin: `~/.cursor/plugins/local/cursor-pa` → `/Users/ori/Documents/cursor-pa`
 
 Agents, personas, toolkits, and per-user environments. VAT skills, rules, commands, and the `ori-pa` agent live in the vat-collector repo (`.cursor/`), not in this plugin, until they are merged here.
 
@@ -12,7 +12,7 @@ Living data stays outside this plugin (`MY_PA_HOME`, default `/Users/ori/my-pa`)
 
 ## Enable
 
-1. Cursor → **Settings → Rules / Plugins** → enable **pa**
+1. Cursor → **Settings → Rules / Plugins** → enable **cursor-pa**
 2. Configure `MY_PA_HOME`
 3. Reload Window
 
@@ -31,4 +31,4 @@ Living data stays outside this plugin (`MY_PA_HOME`, default `/Users/ori/my-pa`)
 |--------|--------|
 | `cursor-devops-skills-plugin` | Aidoc / RB Lock **engineering** |
 | vat-collector `.cursor/` | VAT skills, rules, commands, `ori-pa` agent (this project only) |
-| `pa` | Account manager, personas, toolkits, environments |
+| `cursor-pa` | Account manager, personas, toolkits, environments |

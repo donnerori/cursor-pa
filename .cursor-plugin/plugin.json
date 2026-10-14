@@ -1,6 +1,6 @@
 {
-  "name": "pa",
-  "displayName": "pa",
+  "name": "cursor-pa",
+  "displayName": "cursor-pa",
   "version": "0.5.0",
   "description": "Account manager, personas, and toolkits. VAT skills, rules, and the ori-pa agent stay in the vat-collector repo until merge.",
   "author": {
@@ -8,7 +8,7 @@
   },
   "license": "MIT",
   "keywords": [
-    "pa",
+    "cursor-pa",
     "account-manager",
     "expenses",
     "vat",

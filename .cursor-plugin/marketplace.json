@@ -1,5 +1,5 @@
 {
-  "name": "pa",
+  "name": "cursor-pa",
   "owner": {
     "name": "Ori Donner"
   },
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "pa",
+      "name": "cursor-pa",
       "source": ".",
       "description": "Skills, rules, and environment hook for Ori's personal assistant"
     }
