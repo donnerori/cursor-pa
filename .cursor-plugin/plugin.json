@@ -1,14 +1,16 @@
 {
   "name": "pa",
   "displayName": "pa",
-  "version": "0.4.0",
-  "description": "Ori's personal assistant \u2014 skills/rules SSOT. Data in MY_PA_HOME. VAT income/expenses/donations + include-review canvas.",
+  "version": "0.5.0",
+  "description": "Account manager, personas, and toolkits. VAT skills, rules, and the ori-pa agent stay in the vat-collector repo until merge.",
   "author": {
     "name": "Ori Donner"
   },
   "license": "MIT",
   "keywords": [
     "pa",
+    "account-manager",
+    "expenses",
     "vat",
     "sumit",
     "gmail",
@@ -21,9 +23,9 @@
     "properties": {
       "MY_PA_HOME": {
         "type": "string",
-        "title": "PA plugin directory",
-        "description": "Absolute path to the pa plugin (skills, rules, agents).",
-        "default": "/Users/ori/Documents/pa"
+        "title": "Data home",
+        "description": "Absolute path to contacts, invoices, and .env. Not this plugin directory. VAT skills and rules are in the vat-collector repo until merge.",
+        "default": "/Users/ori/my-pa"
       },
       "GOOGLE_OAUTH_CLIENT_ID": {
         "type": "string",
