@@ -2,6 +2,7 @@
 id: mivtzoim-manager
 displayName: Mivtzoim manager
 description: Uses every persona listed below.
+model: gpt-5.6-sol-medium
 personas:
   - ot-bsefer-hatora
   - weekly-report
@@ -10,6 +11,8 @@ personas:
 # Mivtzoim manager
 
 This file is the agent. It is not a persona and it is not a skill. It uses every persona in `personas` above.
+
+Runs on **GPT-5.6 Sol, medium** (`gpt-5.6-sol-medium`).
 
 | Persona | When |
 |---------|------|

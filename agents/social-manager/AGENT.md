@@ -2,12 +2,15 @@
 id: social-manager
 displayName: Social manager
 description: Uses every persona listed below.
+model: claude-sonnet-5-5-high
 personas: []
 ---
 
 # Social manager
 
 This file is the agent. It is not a persona and it is not a skill. It uses every persona in `personas` above.
+
+Runs on **Claude Sonnet 5.5, high** (`claude-sonnet-5-5-high`).
 
 No personas yet.
 

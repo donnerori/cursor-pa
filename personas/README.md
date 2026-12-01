@@ -18,6 +18,8 @@ Roles an agent uses. Skills come from the toolkits on the persona. `expense-coll
 | [data-indexer](data-indexer/PERSONA.md) | Data indexer | data-manager | Index a staged file from `raw/<service>/` into the OKF bundle |
 | [data-analyzer](data-analyzer/PERSONA.md) | Data analyzer | data-manager | Keep those facts as structured baseline context in cursor-pa-data |
 | [mcp-manager](mcp-manager/PERSONA.md) | MCP manager | laptop-manager | Find an MCP server, rank three candidates with OpenSSF Scorecard, install the chosen one, watch every configured server every five minutes, report status, and fix a server the watch marked failed |
+| [legal-counsel](legal-counsel/PERSONA.md) | Legal counsel | legal-manager | Read a notice, ticket, or debt claim, check it against the record and the law, list the options with deadlines, and track the matter |
+| [correspondence-drafter](correspondence-drafter/PERSONA.md) | Correspondence drafter | legal-manager | Write a formal Hebrew email or message to a government office, the municipality, or a collector. Drafts only |
 
 Order for one expense: expense tracker, then expense collector, then source tracker, then payment tracker, then expense analyzer, then expense optimizer. The data collector merges the bank and card transactions into one unit, then labels each row with an English category. The Hebrew Moneytor label stays on the row for the app. The expense analyzer totals that unit by category.
 

@@ -2,6 +2,7 @@
 id: data-manager
 displayName: Data manager
 description: Uses every persona listed below.
+model: claude-sonnet-5-5-high
 personas:
   - data-collector
   - data-indexer
@@ -11,6 +12,8 @@ personas:
 # Data manager
 
 This file is the agent. It is not a persona and it is not a skill. It uses every persona in `personas` above.
+
+Runs on **Claude Sonnet 5.5, high** (`claude-sonnet-5-5-high`).
 
 This agent starts the personal assistant. Its first job is to gather the user's identity and account facts from email and keep them in cursor-pa-data as structured initial context.
 
