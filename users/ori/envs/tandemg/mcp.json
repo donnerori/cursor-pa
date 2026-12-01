@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "outlook-graph": {
-      "command": "/Users/ori/Documents/mcp-servers/outlook/run.sh",
+      "command": "/Users/ori/Documents/cursor-pa-tools/outlook/run.sh",
       "args": []
     }
   }

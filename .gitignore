@@ -5,9 +5,16 @@ __pycache__/
 # macOS
 .DS_Store
 
+# Watch reports
+var/
+
 # Secrets stay in the data workspace, not this plugin
 .env
 .env.*
 credentials.json
 client_secret*.json
 *.pem
+
+# Machine-local MCP wiring (absolute paths)
+.cursor/mcp.json
+.codex/

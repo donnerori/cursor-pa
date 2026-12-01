@@ -1,31 +1,46 @@
 {
   "mcpServers": {
-    "people": {
-      "url": "https://people.googleapis.com/mcp/v1",
-      "auth": {
-        "CLIENT_ID": "${GOOGLE_OAUTH_CLIENT_ID}",
-        "CLIENT_SECRET": "${GOOGLE_OAUTH_CLIENT_SECRET}",
-        "scopes": [
-          "https://www.googleapis.com/auth/gmail.readonly",
-          "https://www.googleapis.com/auth/gmail.compose",
-          "https://www.googleapis.com/auth/drive.readonly",
-          "https://www.googleapis.com/auth/drive.file",
-          "https://www.googleapis.com/auth/calendar.calendarlist.readonly",
-          "https://www.googleapis.com/auth/calendar.events.readonly",
-          "https://www.googleapis.com/auth/documents.readonly",
-          "https://www.googleapis.com/auth/spreadsheets.readonly",
-          "https://www.googleapis.com/auth/contacts.readonly",
-          "https://www.googleapis.com/auth/userinfo.profile"
-        ]
-      }
-    },
-    "sumit": {
-      "command": "/Users/ori/Documents/mcp-servers/sumit/run.sh",
-      "args": []
-    },
     "whatsapp": {
-      "command": "/Users/ori/Documents/mcp-servers/whatsapp/run.sh",
+      "command": "/Users/ori/Documents/cursor-pa-tools/whatsapp/run.sh",
       "args": []
+    },
+    "gmail": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/gmail/run.sh",
+      "args": ["ori"]
+    },
+    "gmail-eti": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/gmail/run.sh",
+      "args": ["eti"]
+    },
+    "google-drive": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/google-drive/run.sh",
+      "args": []
+    },
+    "israeli-bank": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/israeli-bank/run.sh",
+      "args": ["ori"]
+    },
+    "israeli-bank-eti": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/israeli-bank/run.sh",
+      "args": ["eti"]
+    },
+    "service-portal": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/service-portal/run.sh",
+      "args": []
+    },
+    "chrome-devtools": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/chrome-devtools/run.sh",
+      "args": []
+    },
+    "speedy": {
+      "command": "/Users/ori/Documents/cursor-pa-tools/speedy/run.sh",
+      "args": []
+    },
+    "camscanner": {
+      "url": "https://ai-tools.camscanner.com/mcp",
+      "headers": {
+        "X-IS-AGENT": "general"
+      }
     }
   }
 }

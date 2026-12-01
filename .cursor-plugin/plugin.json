@@ -2,31 +2,23 @@
   "name": "cursor-pa",
   "displayName": "cursor-pa",
   "version": "0.5.0",
-  "description": "Account manager, personas, and toolkits. VAT skills, rules, and the ori-pa agent stay in the vat-collector repo until merge.",
+  "description": "Account manager, mivtzoim manager, office manager, data manager, laptop manager, mobile manager, social manager, personas, toolkits, and per-user environments.",
   "author": {
     "name": "Ori Donner"
   },
   "license": "MIT",
+  "skills": "./skills/",
   "keywords": [
     "cursor-pa",
     "account-manager",
+    "data-manager",
     "expenses",
-    "vat",
-    "sumit",
     "gmail",
-    "people",
-    "rb-lock",
-    "freelance"
+    "people"
   ],
   "variables": {
     "type": "object",
     "properties": {
-      "MY_PA_HOME": {
-        "type": "string",
-        "title": "Data home",
-        "description": "Absolute path to contacts, invoices, and .env. Not this plugin directory. VAT skills and rules are in the vat-collector repo until merge.",
-        "default": "/Users/ori/my-pa"
-      },
       "GOOGLE_OAUTH_CLIENT_ID": {
         "type": "string",
         "title": "Google OAuth Client ID",
@@ -37,9 +29,6 @@
         "title": "Google OAuth Client Secret",
         "description": "Web application OAuth client secret for Workspace MCP"
       }
-    },
-    "required": [
-      "MY_PA_HOME"
-    ]
+    }
   }
 }

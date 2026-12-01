@@ -1,15 +1,17 @@
 ---
 id: expense-tracker
 displayName: Expense tracker
-description: Searches Gmail for traces of expenses.
+description: Identifies who was paid and records those expense sources.
 toolkits: []
 onDemandToolkits: []
 ---
 
 # Expense tracker
 
-Search Gmail for traces of expenses: invoice mail, receipts, and charge notices.
+Identify the sources of expenses and record those sources in cursor-pa-data.
 
-For each trace, return the message, sender, date, amount when the mail states one, and any attachment or link on that message.
+A source is who was paid: the store, the biller, or the service. A payment method is not a source. A credit card, a standing direct debit, and a cheque are how the money left, not where it was spent.
 
-Verification of that mail inside the sending application is `source-tracker`. The bank or card row is `payment-tracker`. Sumit income stays on the account manager.
+Do not collect the expense. The amount and the raw payment row are `expense-collector`.
+
+Checking a source's own record is `source-tracker`. Matching a bank or card row to one expense is `payment-tracker`. Totals and categories of recorded expenses are `expense-analyzer`. Proposals to reduce them are `expense-optimizer`.

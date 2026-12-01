@@ -1,28 +1,32 @@
 # cursor-pa (Cursor plugin)
 
-Local plugin: `~/.cursor/plugins/local/cursor-pa` → `/Users/ori/Documents/cursor-pa`
+Local plugin: `~/.cursor/plugins/local/cursor-pa` → `/Users/ori/Documents/cursor-pa-harness`
 
-Agents, personas, toolkits, and per-user environments. VAT skills, rules, commands, and the `ori-pa` agent live in the vat-collector repo (`.cursor/`), not in this plugin, until they are merged here.
+Agents, personas, toolkits, and per-user environments. A toolkit lives once under `toolkits/<id>/`. Each environment that uses it links that folder into its own `rules/` and `skills/`.
 
-Toolkit skill names (`vat-invoice-collection`, `vat-bimonthly-invoices`, `invoice-include-review`, `people-registry`, `google-workspace-mcp-setup`) resolve only when the vat-collector project is open.
+## Harness
 
-## Data home
+| Folder | Role |
+|--------|------|
+| `cursor-pa-harness` | This plugin. Agents, personas, skills, and which programs an environment starts. |
+| `cursor-pa-tools` | Programs Cursor starts. One folder per server, each with `run.sh`. |
+| `cursor-pa-data` | Household OKF 0.3 bundle. `index.md` is the root, `raw/<service>/` is staged ingestion, `records/` is a finished concept, `runs/` is one ETL pass. |
 
-Living data stays outside this plugin (`MY_PA_HOME`, default `/Users/ori/my-pa`). `vat-collector` is not merged yet.
+Inside this repo, `.cursor/rules/` and `.cursor/skills/` are local. `skills/`, `agents/`, `personas/`, and `users/<user>/envs/<env>/` are the plugin. `.cursor-plugin/plugin.json` publishes `skills/`. The local `cursor-pa-data` skill is how a run fetches the baseline and where it lands output.
 
 ## Enable
 
 1. Cursor → **Settings → Rules / Plugins** → enable **cursor-pa**
-2. Configure `MY_PA_HOME`
-3. Reload Window
+2. Reload Window
 
 ## Components
 
 | Kind | Contents |
 |------|----------|
-| **Agents** | `agents/<id>/AGENT.md` — `account-manager` uses `expense-tracker`, `source-tracker`, `payment-tracker` |
+| **Agents** | `agents/<id>/AGENT.md` — `account-manager` uses `expense-tracker`, `expense-collector`, `source-tracker`, `payment-tracker`, `expense-analyzer`, `expense-optimizer`; `mivtzoim-manager` uses `ot-bsefer-hatora`, `weekly-report`; `office-manager` uses `doc-archiver`, `multimedia-archiver`; `data-manager` uses `data-collector`, `data-indexer`, `data-analyzer`; `laptop-manager` uses `mcp-manager`; `mobile-manager` and `social-manager` have no personas yet |
 | **Personas** | `personas/<id>/PERSONA.md` |
-| **Toolkits** | `toolkits/<id>/TOOLKIT.md` — `books`, `expenses`, `people`, `workspace` |
+| **Toolkits** | `gmail` linked from ori personal. `outlook` linked from ori tandemg. `whatsapp` linked from ori personal, aidoc, and tikal. No skills in them yet |
+| **Skills** | `skills/<name>/SKILL.md` — `israeli-bank-credentials` stores a bank or card login in the keychain for the israeli-bank server; `fetch-credit-card-data` and `fetch-bank-account-data` fetch the raw rows; `merge-data` makes one unit; `classify-data` labels each row; `aggregate-data` totals the rows by category; `stage-raw-data` lands an ingested file in `raw/<service>/`; `fetch-camscanner-data` downloads CamScanner scans into `raw/camscanner`; `suggest-mcp-server` ranks three registry candidates with OpenSSF Scorecard; `install-mcp-server` installs the chosen server as its own directory under cursor-pa-tools; `mcp-server-status` reports the latest sanity check; `watch-mcp-servers` runs that check every five minutes; `repair-mcp-server` fixes a server the watch marked failed; `service-portal` signs in to a service private zone with the SMS code from Messages for web and reads the page; `map-supplier-services` fetches every product at one supplier by running that supplier's reader, and writes `output/services/<supplier>/`; `switch-google-mailbox` temporarily moves Gmail (and shared Google MCP plugins) to another household `google_account` such as Eti's, then restores Ori |
 | **Environments** | `users/<user>/envs/<env>/` — MCP plus that env’s rules. `hooks/hooks.json` uses the Mac login as `<user>` and `personal` unless the open project’s `.cursor/env` names another environment or `<user>/<env>` |
 
 ## vs other plugins
@@ -30,5 +34,4 @@ Living data stays outside this plugin (`MY_PA_HOME`, default `/Users/ori/my-pa`)
 | Plugin | Scope |
 |--------|--------|
 | `cursor-devops-skills-plugin` | Aidoc / RB Lock **engineering** |
-| vat-collector `.cursor/` | VAT skills, rules, commands, `ori-pa` agent (this project only) |
-| `cursor-pa` | Account manager, personas, toolkits, environments |
+| `cursor-pa` | Account manager, mivtzoim manager, office manager, data manager, laptop manager, mobile manager, social manager, personas, toolkits, environments |

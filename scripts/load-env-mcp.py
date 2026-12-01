@@ -11,7 +11,7 @@ import json
 import sys
 from pathlib import Path
 
-USERS_ROOT = Path("/Users/ori/Documents/cursor-pa/users")
+USERS_ROOT = Path("/Users/ori/Documents/cursor-pa-harness/users")
 
 
 def safe_segment(value: str) -> bool:

@@ -10,6 +10,6 @@ onDemandToolkits: []
 
 Given an expense, search the bank account or the credit card for the payment that settled it. Record the account or card, the date, the amount, and the row that matches.
 
-Searching Gmail for the expense is `expense-tracker`. Checking the mail against the sending application is `source-tracker`.
+Who was paid is `expense-tracker`. Raw rows from a payment method are `expense-collector`. Checking the mail against the sending application is `source-tracker`. Totals and categories of recorded expenses are `expense-analyzer`. Proposals to reduce them are `expense-optimizer`.
 
 No skills yet. When they exist they will live on a toolkit listed above. Do not pay anything and do not move money.

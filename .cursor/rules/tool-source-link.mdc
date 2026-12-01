@@ -1,0 +1,14 @@
+---
+description: When adding a program under cursor-pa-tools, link the source repo or the docs it follows, in the tool README and the tools index.
+alwaysApply: true
+---
+
+# Tool source link
+
+When you add a server under `/Users/ori/Documents/cursor-pa-tools/<id>/`:
+
+1. Put a Source section at the top of `<id>/README.md`.
+2. Link the upstream repository as a markdown URL. If the tool follows documentation that is not that repository, link that too.
+3. Add the same link on that server's row in `/Users/ori/Documents/cursor-pa-tools/README.md`.
+
+A name without a URL is not enough. The link is there so the repo or the docs open in one click.

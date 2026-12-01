@@ -1,8 +1,9 @@
 {
+  "version": 1,
   "hooks": {
     "workspaceOpen": [
       {
-        "command": "/Users/ori/Documents/cursor-pa/scripts/load-env-mcp.py"
+        "command": "/Users/ori/Documents/cursor-pa-harness/scripts/load-env-mcp.py"
       }
     ]
   }

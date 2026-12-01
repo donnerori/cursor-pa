@@ -8,6 +8,12 @@ personas/<id>/PERSONA.md
 toolkits/<id>/TOOLKIT.md
 ```
 
-| Agent | Toolkits | Personas |
-|-------|----------|----------|
-| [account-manager](account-manager/AGENT.md) | `books` | expense-tracker, source-tracker, payment-tracker |
+| Agent | Personas |
+|-------|----------|
+| [account-manager](account-manager/AGENT.md) | expense-tracker, expense-collector, source-tracker, payment-tracker, expense-analyzer, expense-optimizer |
+| [mivtzoim-manager](mivtzoim-manager/AGENT.md) | ot-bsefer-hatora, weekly-report |
+| [office-manager](office-manager/AGENT.md) | doc-archiver, multimedia-archiver |
+| [data-manager](data-manager/AGENT.md) | data-collector, data-indexer, data-analyzer |
+| [laptop-manager](laptop-manager/AGENT.md) | mcp-manager |
+| [mobile-manager](mobile-manager/AGENT.md) | none yet |
+| [social-manager](social-manager/AGENT.md) | none yet |
