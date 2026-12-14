@@ -14,6 +14,6 @@ A payment method is how the money left: a credit card, a standing direct debit o
 
 Leave the rows unmerged. A credit card charge and the bank payment of that card both stay in the raw data. Building the Moneytor data unit from these rows is `data-collector`.
 
-Fetch card rows with `fetch-credit-card-data`. Fetch bank rows, including a standing direct debit or a cheque, with `fetch-bank-account-data`.
+Fetch card rows and bank rows, including a standing direct debit or a cheque, with `fetch-transactions`.
 
 Do not pay anything and do not move money.

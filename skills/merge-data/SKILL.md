@@ -2,7 +2,7 @@
 name: merge-data
 description: >-
   Merges raw bank-account and credit-card transactions into one data unit.
-  Use after fetch-credit-card-data and fetch-bank-account-data have landed
+  Use after fetch-transactions have landed
   etl/raw/fetched/open-banking/<YYYY-MM>/. Does not classify and does not aggregate.
 ---
 

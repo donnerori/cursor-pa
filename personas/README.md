@@ -1,6 +1,6 @@
 # Personas
 
-Roles an agent uses. Skills come from the toolkits on the persona. `expense-collector` uses `fetch-credit-card-data` and `fetch-bank-account-data`. `data-collector` uses `merge-data` and `classify-data`. `expense-analyzer` uses `aggregate-data`. `doc-archiver` uses `fetch-camscanner-data`. `data-collector` uses `stage-raw-data`. `mcp-manager` uses `suggest-mcp-server`, `install-mcp-server`, `mcp-server-status`, `watch-mcp-servers`, and `repair-mcp-server`. `expense-optimizer` uses `local-service-search`. The other personas have no skills yet.
+Roles an agent uses. Skills come from the toolkits on the persona. `expense-collector` uses `fetch-transactions`. `data-collector` uses `merge-data` and `classify-data`. `expense-analyzer` uses `aggregate-data`. `doc-archiver` uses `fetch-camscanner-data`. `data-collector` uses `stage-raw-data`. `mcp-manager` uses `suggest-mcp-server`, `install-mcp-server`, `mcp-server-status`, `watch-mcp-servers`, and `repair-mcp-server`. `expense-optimizer` uses `local-service-search`. The other personas have no skills yet.
 
 | Id | Display name | Agent | Job |
 |----|----------------|-------|-----|

@@ -1,0 +1,17 @@
+---
+description: A fresh fetch of transactions replaces the older fetch of the same account, card, or source and period, but only after the new file is saved and checked.
+alwaysApply: true
+---
+
+# Replace the older fetch
+
+Ori prefers an older dump to no dump.
+
+- Applies to every transaction dump under `etl/raw/fetched/<source>/`, for any source (open-banking bank and card files today, any later source the same way). After a fetch lands a new transactions file, run skill `replace-older-fetch`. It deletes the older dump of the same source, the same account or card (`concept`), and the same period.
+- A fetch returns everything from its `startDate` to now. It is a full snapshot of that window, not a continuation of the last file. A new file therefore replaces the older one only when it covers the same window or a wider one.
+- Delete only after the new file is on disk and passes the checks in that skill. A failed, partial, empty, or shorter-window fetch deletes nothing. Say what failed.
+- Never `etl/raw/artifacts/`, a PDF, another period, another account or card, or a file that is not a transactions dump.
+- Delete exact paths and update that source's `about.md` manifest in the same step. Report what was deleted and what was kept.
+- A record whose `inputs:` names a deleted file is stale. Report it. Do not edit it.
+
+This is the one exception to "raw is write-once". It applies to refetchable transaction dumps, not to anything under `artifacts/`.

@@ -19,7 +19,7 @@ Three folders next to each other.
 | `database/index.md` | Bundle root. People, institutions, and services are the baseline concepts. Accounts, cards, and payment methods are under `database/services/finance/`. A concept id is a path under `database/` without `.md`. |
 | `planning/` | Open work to finish (`planning/open/`). Formerly `tasks/`. |
 | `etl/about.md` | How data moves from `etl/raw/` to `etl/indexed/` to `etl/reports/`. Open this first for ETL. |
-| `etl/raw/fetched/<source>/` | Data a collector can fetch again (API dumps, scrapes, polling logs). Write-once. |
+| `etl/raw/fetched/<source>/` | Data a collector can fetch again (API dumps, scrapes, polling logs). Write-once. A newer checked fetch of the same source, account or card, and period replaces the older transactions dump (`replace-older-fetch`). |
 | `etl/raw/artifacts/<source>/` | Irreplaceable files. Every PDF is an artifact. Write-once. Never deleted or moved after landing. |
 | `etl/indexed/<source>/` | One indexed record per raw file, at the same relative path as that file. Pipelines read indexed data or database concepts, never raw. |
 | `etl/reports/<report>/<period>/` | One `enriched.json` plus `report.md`. Scratch for a pass (`merged.json`, `classified.json`, `aggregated.json`) lives here too. Derived and rebuildable; do not delete after a run. |
