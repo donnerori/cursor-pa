@@ -10,7 +10,7 @@ Agents, personas, toolkits, and per-user environments. A toolkit lives once unde
 |--------|------|
 | `cursor-pa-harness` | This plugin. Agents, personas, skills, and which programs an environment starts. |
 | `cursor-pa-tools` | Programs Cursor starts. One folder per server, each with `run.sh`. |
-| `cursor-pa-data` | Household OKF 0.3 bundle. `index.md` is the root, `raw/<service>/` is staged ingestion, `records/` is a finished concept, `runs/` is one ETL pass. |
+| `cursor-pa-data` | Household data repo. The OKF 0.3 bundle is `database/` (`database/index.md` is its root), `planning/` is open work, `raw/<service>/` is staged ingestion, `records/` is a finished concept, `runs/` is one ETL pass. |
 
 Inside this repo, `.cursor/rules/` and `.cursor/skills/` are local. `skills/`, `agents/`, `personas/`, and `users/<user>/envs/<env>/` are the plugin. `.cursor-plugin/plugin.json` publishes `skills/`. The local `cursor-pa-data` skill is how a run fetches the baseline and where it lands output.
 

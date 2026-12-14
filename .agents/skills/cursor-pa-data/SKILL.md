@@ -15,9 +15,9 @@ Root: `/Users/ori/Documents/cursor-pa-data`
 
 ## Fetch
 
-Open `index.md` first. Then open only the concept files that task needs. A concept id is the path without `.md` (`services/finance/credit-cards/visa-cal-ori`). The bundle is OKF 0.3. `runs/` holds assets for one pass, not concepts.
+Open `database/index.md` first. Then open only the concept files that task needs. A concept id is the path under `database/` without `.md` (`services/finance/credit-cards/visa/ori` is the file `database/services/finance/credit-cards/visa/ori.md`). The bundle is OKF 0.3. `runs/` holds assets for one pass, not concepts.
 
-Follow markdown links for relationships, such as which card is paid from which account. Use the frontmatter `resource` and the keychain accounts in the body to choose an MCP server. A shared login such as Max has no person prefix; its concept file names the one server that holds it. A fact the baseline already states does not need a mail or bank search.
+Follow markdown links for relationships, such as which card is paid from which account. Use the frontmatter `resource` and the keychain accounts in the body to choose an MCP server. Cards live under `services/finance/credit-cards/<issuer>/<person>/<last4>`; the login is that person's `about.md`. A fact the baseline already states does not need a mail or bank search.
 
 A payment method is how the money left. It is not the source of an expense. The source is who was paid. Payment methods on file are `services/finance/payment-methods/credit-card`, `services/finance/payment-methods/standing-direct-debit`, and `services/finance/payment-methods/cheque`. Cash is not a payment method.
 
@@ -41,13 +41,13 @@ Create `runs/<run-id>/`. The id is `<YYYY-MM-DD>-<short-name>`, for example `run
 
 `expense-collector` keeps raw rows from each payment method, using `fetch-credit-card-data` and `fetch-bank-account-data`. Those rows stay in `runs/<run-id>/raw/`. `merge-data` reads that folder and writes `merged.json`. `rows` there is the single data unit. A credit card charge and the bank payment of that card are one row. `classify-data` reads that unit and writes `classified.json`. Each row uses the English `category` (`label_en`) for the personal assistant, and keeps `category_id` plus the Hebrew `category_label` for Moneytor. A group heading is not a category. `aggregate-data` reads those rows and writes `aggregated.json`, one total per category. The durable copy of the classified unit goes under `records/finance/expenses/`.
 
-A payment row names the concept id (`services/finance/credit-cards/visa-cal-ori`, `services/finance/payment-methods/standing-direct-debit`, or `services/finance/payment-methods/cheque`). It does not contain a password or a keychain value.
+A payment row names the concept id (`services/finance/credit-cards/visa/ori`, `services/finance/payment-methods/standing-direct-debit`, or `services/finance/payment-methods/cheque`). It does not contain a password or a keychain value.
 
 ## Promote
 
 When the match is good, write one OKF concept under `records/<domain>/`. The file has frontmatter `type`, `title`, and `description`. Finance expenses go in `records/finance/expenses/`. Then delete the run folder.
 
-Baseline facts stay in `people/`, `institutions/`, and `services/`. Accounts, cards, and payment methods are under `services/finance/`. A finished run does not stay in `runs/`.
+Baseline facts stay in `database/people/`, `database/institutions/`, and `database/services/`. Accounts, cards, and payment methods are under `services/finance/`. A finished run does not stay in `runs/`.
 
 ## Service
 
@@ -59,7 +59,7 @@ description: <One sentence.>
 website: unknown
 webapp: unknown
 account_holder: people/family/nuclear-family/ori
-payment_method: services/finance/credit-cards/visa-cal-ori-8667
+payment_method: services/finance/credit-cards/visa/ori/8667
 authentication: unknown
 customer_service:
   phone: unknown
@@ -67,6 +67,6 @@ customer_service:
   email: unknown
 ```
 
-`website` is the private-zone https URL. `webapp` is the personal-area web app. `service-portal` opens `website`. `account_holder` is the person concept whose ת.ז. the provider registers for KYC and cancels; use that person's `id_number`, not the sender of the mail. `payment_method` is the specific card or account concept when known (payer derives from that instrument); otherwise a generic method under `finance/payment-methods/` (`credit-card`, `standing-direct-debit`, `cheque`), or `unknown`. `authentication` is the shared sign-in gate when two or more providers use it. `customer_service` records the provider's phone, WhatsApp, and email. A fact that is not known is `unknown`. Do not invent a website, a phone, a WhatsApp id, an email, an account holder, or a payment method.
+`website` is the private-zone https URL. `webapp` is the personal-area web app. `service-portal` opens `website`. `account_holder` is the person concept whose ת.ז. the provider registers for KYC and cancels; use that person's `id_number`, not the sender of the mail. `payment_method` is the specific card or account concept when known (payer derives from that instrument); otherwise a generic method under `finance/payment-methods/` (`credit-card`, `standing-direct-debit`, `cheque`), or `unknown`. `authentication` is the shared sign-in gate when two or more providers use it. `human_challenge` is a private-zone login step only a person can finish in a visible window (for example `recaptcha-image`); omit or `unknown` when headless sign-in works. `customer_service` records the provider's phone, WhatsApp, and email. A fact that is not known is `unknown`. Do not invent a website, a phone, a WhatsApp id, an email, an account holder, or a payment method.
 
 Phone lines, bank accounts, cards, and payment methods are not services.

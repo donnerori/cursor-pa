@@ -10,7 +10,7 @@ description: >-
 
 Read-only. Do not pay anything and do not move money.
 
-Open `/Users/ori/Documents/cursor-pa-data/index.md`, then only the account files this task needs. An account file has `type: Bank account`. A missing account file is an unknown. Do not invent an account or an account number.
+Open `/Users/ori/Documents/cursor-pa-data/database/index.md`, then only the account files this task needs. An account file has `type: Bank account`. A missing account file is an unknown. Do not invent an account or an account number.
 
 ## Call
 
@@ -27,7 +27,7 @@ The account file wins when this table and the file disagree. Match each returned
 
 Pass `startDate` as `YYYY-MM-DD`. If the task names no start, use the first day of the current month. Leave `combineInstallments` unset.
 
-The process already holds the login. Do not read the keychain, do not print a password, and do not pass a secret into the tool. A missing login is `israeli-bank-credentials`. If the scrape stops for a code, ask the person for it. Do not invent a phone number or a code, and do not call `two-factor-auth` until the person is ready to receive it.
+The process already holds the login. Do not read the keychain, do not print a password, and do not pass a secret into the tool. A missing login is `israeli-bank-credentials`. If the scrape stops for an SMS code, use `sms-otp` (Messages for web). Do not invent a phone number or a code. Ask the person only if Messages is unpaired after `portal_messages_open`.
 
 ## Keep
 

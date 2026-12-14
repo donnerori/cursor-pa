@@ -16,7 +16,7 @@ For each matter:
 2. Name the claimed basis: the law, regulation, or bylaw it cites. If it cites none, say so.
 3. Check the claim against the record in cursor-pa-data: tickets, payments, credit data, and earlier correspondence. Say whether the record supports it, contradicts it, or is silent.
 4. List the options in order: pay, request evidence, request cancellation, contest (השגה), appeal (ערר), or do nothing. For each, give the deadline and the consequence of missing it.
-5. Record the matter as a task in `tasks/open/` with `status`, `next_action`, and `due`.
+5. Record the matter as a task in `planning/open/` with `status`, `next_action`, and `due`.
 
 Hand any letter or email to `correspondence-drafter`.
 

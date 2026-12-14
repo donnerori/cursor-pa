@@ -12,7 +12,7 @@ description: >-
 
 # Service portal
 
-Server: `service-portal` in the personal environment. Concepts live under `/Users/ori/Documents/cursor-pa-data/services/`. `website` is the private-zone https URL. SMS OTP contract: `sms-otp`.
+Server: `service-portal` in the personal environment. Concepts live under `/Users/ori/Documents/cursor-pa-data/database/services/`. `website` is the private-zone https URL. SMS OTP contract: `sms-otp`.
 
 The goal is data without asking the person. Sign in, read, and save. Ask only when a step below says so.
 
