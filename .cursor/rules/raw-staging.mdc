@@ -14,3 +14,5 @@ Disposable Gmail invoice PDFs go under `raw/invoices/<supplier>/<YYYY-MM>/` with
 `stage-raw-data` is the skill. `data-collector` uses it. `data-indexer` reads `raw/<service>/` and writes the OKF concept. Leave the staged file in place until that index exists.
 
 Expense rows for one finance run stay in `runs/<run-id>/raw/`. `merge-data` reads that folder.
+
+A document `service-portal` captures with `portal_document` lands in `raw/service-portal/<service-id with -->/documents/`, with an `about.md` that lists each file, its size, and its hash. `data-indexer` files it under `documents/` and removes the staged copy.
