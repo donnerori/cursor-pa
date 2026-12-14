@@ -31,7 +31,7 @@ The process already holds the login. Do not read the keychain, do not print a pa
 
 ## Keep
 
-Write the tool result unchanged under `runs/<YYYY-MM-DD>-<short-name>/raw/accounts-discount.json`. Record the concept id of each account number the result contains. An account number with no concept file stays in the result and gets no invented id.
+Write the tool result unchanged under `etl/raw/fetched/open-banking/<YYYY-MM>/banks/discount/`. Record the concept id of each account number the result contains. An account number with no concept file stays in the result and gets no invented id.
 
 A standing direct debit and a cheque are rows in this result, not a second fetch. Keep every transaction the bank returned, including the row that pays a credit-card bill. Do not classify a row, and do not drop that bill because the card charges were fetched separately. That merge is `merge-data`. Cash is not a payment method. A card fetch is `fetch-credit-card-data`.
 

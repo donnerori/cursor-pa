@@ -2,15 +2,15 @@
 name: classify-data
 description: >-
   Labels each row of the merged data unit with an English category. Use after
-  merge-data has written runs/<date>-<name>/merged.json. Does not fetch, merge,
+  merge-data has written etl/reports/expenses/<YYYY-MM>/merged.json. Does not fetch, merge,
   or aggregate.
 ---
 
 # Classify data
 
-Read `rows` in `runs/<YYYY-MM-DD>-<short-name>/merged.json`. Leave that file and `raw/` unchanged. Do not change `people/`, `accounts/`, `cards/`, or `payment-methods/`.
+Read `rows` in `etl/reports/expenses/<YYYY-MM>/merged.json`. Leave that file and `etl/raw/` unchanged. Do not change `people/`, `accounts/`, `cards/`, or `payment-methods/`.
 
-Write `runs/<YYYY-MM-DD>-<short-name>/classified.json`. Copy each merged row and add its category. Keep `dropped` as it arrived from the merge. Read the category lists before writing a row:
+Write `etl/reports/expenses/<YYYY-MM>/classified.json`. Copy each merged row and add its category. Keep `dropped` as it arrived from the merge. Read the category lists before writing a row:
 
 - `/Users/ori/Documents/moneytor/.cursor/rules/moneytor-preparation.mdc`
 - `/Users/ori/Documents/moneytor/.cursor/rules/moneytor-classifications.json`

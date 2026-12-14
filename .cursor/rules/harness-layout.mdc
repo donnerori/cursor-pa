@@ -18,10 +18,11 @@ Three folders next to each other.
 | `index.md` | Repo root. Points to `database/`, `planning/`, and `etl/`. It is not the bundle root. |
 | `database/index.md` | Bundle root. People, institutions, and services are the baseline concepts. Accounts, cards, and payment methods are under `database/services/finance/`. A concept id is a path under `database/` without `.md`. |
 | `planning/` | Open work to finish (`planning/open/`). Formerly `tasks/`. |
-| `etl/about.md` | How data moves from `raw/` to `indexed/` to `reports/`. The `raw/`, `runs/`, `documents/`, and `output/` folders listed below move under `etl/` in a later step. |
-| `raw/<service>/` | Staging for one service. A file from an MCP fetch, a local download, or another agent lands here. `data-indexer` writes the OKF concept. |
-| `records/<domain>/` | Durable OKF concept from a finished run. |
-| `runs/<run-id>/` | ETL scratch assets for one run. Expense rows sit in `runs/<run-id>/raw/`. Delete the folder after the record is written. |
+| `etl/about.md` | How data moves from `etl/raw/` to `etl/indexed/` to `etl/reports/`. Open this first for ETL. |
+| `etl/raw/fetched/<source>/` | Data a collector can fetch again (API dumps, scrapes, polling logs). Write-once. |
+| `etl/raw/artifacts/<source>/` | Irreplaceable files. Every PDF is an artifact. Write-once. Never deleted or moved after landing. |
+| `etl/indexed/<source>/` | One indexed record per raw file, at the same relative path as that file. Pipelines read indexed data or database concepts, never raw. |
+| `etl/reports/<report>/<period>/` | One `enriched.json` plus `report.md`. Scratch for a pass (`merged.json`, `classified.json`, `aggregated.json`) lives here too. Derived and rebuildable; do not delete after a run. |
 
 Passwords stay in the macOS keychain. The baseline names keychain accounts and does not store secrets.
 

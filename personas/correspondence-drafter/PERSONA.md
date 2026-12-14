@@ -18,6 +18,6 @@ Each draft:
 - Names the reply date Ori expects.
 - Uses the address from the record, not one you guessed.
 
-Output the subject, the body, the attachments to include, and the channel. Keep a copy in `raw/` or the matter task.
+Output the subject, the body, the attachments to include, and the channel. Keep a copy in `etl/raw/artifacts/correspondence/` or the matter task.
 
 Do not send. Ori approves each draft.

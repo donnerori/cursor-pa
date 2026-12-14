@@ -31,6 +31,6 @@ The process already holds the login. Do not read the keychain, do not print a pa
 
 ## Keep
 
-Write the tool result unchanged under `runs/<YYYY-MM-DD>-<short-name>/raw/<concept-id>.json`. The concept id uses dashes for the slash (`services/finance/credit-cards/visa/ori` lands at `raw/services-finance-credit-cards-visa-ori.json`). Record the concept id and the server next to the result. Do not drop a field.
+Write the tool result unchanged under `etl/raw/fetched/open-banking/<YYYY-MM>/credits/` (`credits/max/<last4>/transactions.json`, `credits/visa-cal/<last4>/transactions.json`). Record the concept id and the server next to the result. Do not drop a field.
 
 Do not change `people/`, `accounts/`, `cards/`, or `payment-methods/`. Do not classify a row, and do not drop a charge because the same card bill also appears on a bank account. That merge is `merge-data`. A bank account fetch is `fetch-bank-account-data`.

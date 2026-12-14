@@ -2,7 +2,7 @@
 name: fetch-camscanner-data
 description: >-
   Fetches documents from the CamScanner MCP and stages each download in
-  raw/camscanner. Use when listing, searching, or downloading CamScanner
+  etl/raw/artifacts/camscanner. Use when listing, searching, or downloading CamScanner
   scans. Does not write an OKF concept.
 ---
 
@@ -20,6 +20,6 @@ A missing login is that browser sign-in. Do not invent a document, a folder, or 
 
 ## Land
 
-Follow `stage-raw-data`. The download lands in `/Users/ori/Documents/cursor-pa-data/raw/camscanner/`. Office files keep the format CamScanner returned. An image document is the PDF or the JPG zip the tool returned.
+Follow `stage-raw-data`. The download lands in `/Users/ori/Documents/cursor-pa-data/etl/raw/artifacts/camscanner/`. Office files keep the format CamScanner returned. An image document is the PDF or the JPG zip the tool returned.
 
 This skill does not write a concept. Indexing the staged file into the OKF bundle is `data-indexer`.

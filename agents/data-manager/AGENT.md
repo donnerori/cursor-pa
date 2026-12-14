@@ -19,8 +19,8 @@ This agent starts the personal assistant. Its first job is to gather the user's 
 
 | Persona | When |
 |---------|------|
-| `data-collector` | Read the user's email for identity facts, build one Moneytor data unit from the raw expenses, and stage an ingested file under `raw/<service>/` |
-| `data-indexer` | Index a staged file from `raw/<service>/` into the OKF bundle |
+| `data-collector` | Read the user's email for identity facts, build one Moneytor data unit from the raw expenses, and land an ingested file under `etl/raw/` |
+| `data-indexer` | Index a raw file from `etl/raw/` into `etl/indexed/` or a database concept |
 | `data-analyzer` | Check those facts and keep them as structured baseline context |
 
 For a task, read `personas/<id>/PERSONA.md` for the matching row, then its toolkit, then the skills that toolkit lists. Use only personas on this agent.

@@ -7,10 +7,10 @@ alwaysApply: true
 
 A loan agreement, payment schedule, policy, statement, or invoice PDF that a provider shows in its private zone is fetched with `portal_document` (skill `service-portal`, section "Documents").
 
-- Look in this order and stop at the first hit: `documents/` in `cursor-pa-data`, the person's mail, then the portal.
+- Look in this order and stop at the first hit: `etl/raw/artifacts/` in `cursor-pa-data`, the person's mail, then the portal.
 - Do not write a Playwright script, do not screenshot a viewer, and do not fetch the file's URL again. A one-time link answers a second request with 403.
 - Name the control by a hook the site sets (`selector`), then by the heading before it (`after`), and by its visible text last. Text is one site's wording, not a fact about the provider.
 - Read the service's playbook and the site's public app configuration before a live sign-in. A sign-in sends a real SMS to a real phone, so do not repeat one to rediscover what is already written down.
 - Check the saved file: it starts with `%PDF`, and a number printed inside it matches the record.
 - Read only. The tool refuses account actions. A document that reports on a person (a credit-data report) is not fetched unless that person asked.
-- The staged file is not a concept. `data-indexer` files it under `documents/` and removes the staged copy.
+- The raw file is not a concept. `data-indexer` writes a database concept with `sources:` and `process:` (path B) or an `etl/indexed/` record (path A), and sets `Indexed by` on the manifest. It does not move or remove the artifact.
